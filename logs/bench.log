@@ -1,0 +1,143 @@
+2026-03-14 07:40:01,457 DEBUG cd frappe-bench && uv venv env --seed --python python3.14
+2026-03-14 07:40:02,240 LOG Getting frappe
+2026-03-14 07:40:02,240 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-16 --depth 1 --origin upstream
+2026-03-14 07:40:04,960 LOG Installing frappe
+2026-03-14 07:40:04,960 DEBUG cd /home/atul2501/frappe-bench && uv pip install --quiet --upgrade -e /home/atul2501/frappe-bench/apps/frappe  --python /home/atul2501/frappe-bench/env/bin/python
+2026-03-14 07:40:05,861 DEBUG cd /home/atul2501/frappe-bench/apps/frappe && yarn install --check-files
+2026-03-14 07:40:21,549 DEBUG cd frappe-bench && bench build
+2026-03-14 07:40:21,609 INFO /home/atul2501/.local/bin/bench build
+2026-03-14 07:40:32,436 LOG setting up backups
+2026-03-14 07:40:32,440 LOG backups were set up
+2026-03-14 07:40:32,440 INFO Bench frappe-bench initialized
+2026-03-14 07:40:55,901 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-password root --admin-password admin
+2026-03-14 07:41:21,630 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-password root --admin-password admin
+2026-03-14 07:41:27,881 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-password root --admin-password admin
+2026-03-14 07:42:44,481 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-password root --admin-password admin --no-mariadb-socket
+2026-03-14 07:43:28,058 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-password root --admin-password admin
+2026-03-14 07:44:14,110 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-password root --admin-password admin
+2026-03-14 07:44:54,874 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:45:50,001 INFO /home/atul2501/.local/bin/bench set-mariadb-host 127.0.0.1
+2026-03-14 07:45:50,170 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:49:47,037 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:51:19,267 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:51:40,991 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:53:55,378 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:54:31,726 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:59:00,927 INFO /home/atul2501/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe --admin-password admin
+2026-03-14 07:59:44,002 INFO /home/atul2501/.local/bin/bench get-app --branch version-16 erpnext
+2026-03-14 07:59:44,384 LOG Getting erpnext
+2026-03-14 07:59:44,384 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-16 --depth 1 --origin upstream
+2026-03-14 07:59:48,625 LOG Installing erpnext
+2026-03-14 07:59:48,625 DEBUG cd /home/atul2501/frappe-bench && uv pip install --quiet --upgrade -e /home/atul2501/frappe-bench/apps/erpnext  --python /home/atul2501/frappe-bench/env/bin/python
+2026-03-14 07:59:49,898 DEBUG cd /home/atul2501/frappe-bench/apps/erpnext && yarn install --check-files
+2026-03-14 07:59:50,299 DEBUG bench build --app erpnext
+2026-03-14 07:59:50,357 INFO /home/atul2501/.local/bin/bench build --app erpnext
+2026-03-14 08:00:15,594 INFO /home/atul2501/.local/bin/bench --site mysite.local install-app erpnext
+2026-03-14 08:01:59,310 INFO /home/atul2501/.local/bin/bench setup redis
+2026-03-14 08:01:59,507 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:01:59,621 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 08:01:59,621 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 08:01:59,622 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 08:01:59,622 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 08:02:19,780 INFO /home/atul2501/.local/bin/bench --site mysite.local install-app erpnext
+2026-03-14 08:03:12,244 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:03:18,024 INFO /home/atul2501/.local/bin/bench get-app crm https://github.com/frappe/crm
+2026-03-14 08:03:18,028 LOG Getting crm
+2026-03-14 08:03:18,028 DEBUG cd ./apps && git clone https://github.com/frappe/crm  --depth 1 --origin upstream
+2026-03-14 08:03:20,266 LOG Installing crm
+2026-03-14 08:03:20,266 DEBUG cd /home/atul2501/frappe-bench && uv pip install --quiet --upgrade -e /home/atul2501/frappe-bench/apps/crm  --python /home/atul2501/frappe-bench/env/bin/python
+2026-03-14 08:03:21,215 DEBUG cd /home/atul2501/frappe-bench/apps/crm && yarn install --check-files
+2026-03-14 08:03:48,952 DEBUG bench build --app crm
+2026-03-14 08:03:49,011 INFO /home/atul2501/.local/bin/bench build --app crm
+2026-03-14 08:04:12,246 INFO /home/atul2501/.local/bin/bench --site mysite.local install-app crm
+2026-03-14 08:04:48,778 INFO /home/atul2501/.local/bin/bench get-app --branch version-16 hrms
+2026-03-14 08:04:49,135 LOG Getting hrms
+2026-03-14 08:04:49,135 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git --branch version-16 --depth 1 --origin upstream
+2026-03-14 08:04:51,150 LOG Installing hrms
+2026-03-14 08:04:51,150 DEBUG cd /home/atul2501/frappe-bench && uv pip install --quiet --upgrade -e /home/atul2501/frappe-bench/apps/hrms  --python /home/atul2501/frappe-bench/env/bin/python
+2026-03-14 08:04:51,518 DEBUG cd /home/atul2501/frappe-bench/apps/hrms && yarn install --check-files
+2026-03-14 08:05:38,746 DEBUG bench build --app hrms
+2026-03-14 08:05:38,807 INFO /home/atul2501/.local/bin/bench build --app hrms
+2026-03-14 08:05:49,205 INFO /home/atul2501/.local/bin/bench --site mysite.local install-app hrms
+2026-03-14 08:06:54,385 INFO /home/atul2501/.local/bin/bench get-app insights https://github.com/frappe/insights
+2026-03-14 08:06:54,391 LOG Getting insights
+2026-03-14 08:06:54,391 DEBUG cd ./apps && git clone https://github.com/frappe/insights  --depth 1 --origin upstream
+2026-03-14 08:06:57,618 LOG Installing insights
+2026-03-14 08:06:57,618 DEBUG cd /home/atul2501/frappe-bench && uv pip install --quiet --upgrade -e /home/atul2501/frappe-bench/apps/insights  --python /home/atul2501/frappe-bench/env/bin/python
+2026-03-14 08:07:07,901 DEBUG cd /home/atul2501/frappe-bench/apps/insights && yarn install --check-files
+2026-03-14 08:07:23,978 DEBUG bench build --app insights
+2026-03-14 08:07:24,039 INFO /home/atul2501/.local/bin/bench build --app insights
+2026-03-14 08:07:41,987 INFO /home/atul2501/.local/bin/bench --site mysite.local install-app insights
+2026-03-14 08:08:33,217 INFO /home/atul2501/.local/bin/bench --site mysite.local install-app insights
+2026-03-14 08:12:31,229 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:12:31,348 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 08:12:31,348 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 08:12:31,348 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 08:12:31,352 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 08:13:38,361 INFO /home/atul2501/.local/bin/bench restart
+2026-03-14 08:13:40,018 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:13:40,124 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 08:13:40,124 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 08:13:40,124 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 08:13:40,124 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 08:14:24,594 INFO /home/atul2501/.local/bin/bench --site mysite.local add-to-hosts
+2026-03-14 08:14:46,685 INFO /home/atul2501/.local/bin/bench restart
+2026-03-14 08:14:48,785 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:14:48,891 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 08:14:48,891 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 08:14:48,892 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 08:14:48,892 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 08:15:49,481 INFO /home/atul2501/.local/bin/bench --site mysite.local set-config server_script_enabled 1
+2026-03-14 08:15:49,977 INFO /home/atul2501/.local/bin/bench --site mysite.local enable-scheduler
+2026-03-14 08:15:50,557 INFO /home/atul2501/.local/bin/bench use mysite.local
+2026-03-14 08:16:07,009 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:16:07,115 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 08:16:07,115 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 08:16:07,115 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 08:16:07,115 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 08:17:14,624 INFO /home/atul2501/.local/bin/bench restart
+2026-03-14 08:17:15,964 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 08:17:16,070 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 08:17:16,070 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 08:17:16,070 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 08:17:16,070 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 09:55:07,115 INFO /home/atul2501/.local/bin/bench --site mysite.local list-apps
+2026-03-14 12:00:07,535 INFO /home/atul2501/.local/bin/bench --verbose --site all backup
+2026-03-14 12:41:44,143 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 12:41:44,255 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 12:41:44,255 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 12:41:44,255 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 12:41:44,258 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 12:42:21,504 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 12:42:21,610 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 12:42:21,610 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 12:42:21,610 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 12:42:21,611 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 12:45:38,985 INFO /home/atul2501/.local/bin/bench --site mysite.local execute migration.import_to_erpnext.import_all
+2026-03-14 12:45:55,320 INFO /home/atul2501/.local/bin/bench --site mysite.local execute migration.import_to_erpnext
+2026-03-14 12:46:05,429 INFO /home/atul2501/.local/bin/bench --site mysite.local execute migration.import_to_erpnext
+2026-03-14 12:46:25,886 INFO /home/atul2501/.local/bin/bench --site mysite.local console
+2026-03-14 12:56:14,579 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 12:56:14,693 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 12:56:14,693 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 12:56:14,693 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 12:56:14,694 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 12:56:25,910 INFO /home/atul2501/.local/bin/bench start
+2026-03-14 12:56:26,018 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-14 12:56:26,019 INFO /home/atul2501/.local/bin/bench watch
+2026-03-14 12:56:26,019 INFO /home/atul2501/.local/bin/bench schedule
+2026-03-14 12:56:26,019 INFO /home/atul2501/.local/bin/bench worker
+2026-03-14 14:04:04,339 INFO /home/atul2501/.local/bin/bench --site mysite.local console
+2026-03-14 14:22:50,450 INFO /home/atul2501/.local/bin/bench --site mysite.local get-config developer_mode
+2026-03-14 14:24:15,509 INFO /home/atul2501/.local/bin/bench --site mysite.localhost show -config
+2026-03-14 14:24:23,727 INFO /home/atul2501/.local/bin/bench --site mysite.localhost show --config
+2026-03-14 14:24:53,306 INFO /home/atul2501/.local/bin/bench --site mysite.local show -config
+2026-03-14 14:25:03,613 INFO /home/atul2501/.local/bin/bench --site mysite.local shown -config
+2026-03-14 14:25:08,303 INFO /home/atul2501/.local/bin/bench --site mysite.local shown-config
+2026-03-14 14:25:10,760 INFO /home/atul2501/.local/bin/bench --site mysite.local show-config
+2026-03-14 18:00:07,608 INFO /home/atul2501/.local/bin/bench --verbose --site all backup
+2026-03-15 02:04:55,169 INFO /home/atul2501/.local/bin/bench start
+2026-03-15 02:04:55,288 INFO /home/atul2501/.local/bin/bench serve --port 8002
+2026-03-15 02:04:55,288 INFO /home/atul2501/.local/bin/bench worker
+2026-03-15 02:04:55,288 INFO /home/atul2501/.local/bin/bench watch
+2026-03-15 02:04:55,292 INFO /home/atul2501/.local/bin/bench schedule

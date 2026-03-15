@@ -1,0 +1,22 @@
+{
+ "background_workers": 1,
+ "db_host": "localhost",
+ "db_port": 3306,
+ "db_socket": "/run/mysqld/mysqld.sock",
+ "default_site": "mysite.local",
+ "file_watcher_port": 6789,
+ "frappe_user": "atul2501",
+ "gunicorn_workers": 65,
+ "live_reload": true,
+ "rebase_on_pull": false,
+ "redis_cache": "redis://127.0.0.1:13002",
+ "redis_queue": "redis://127.0.0.1:11002",
+ "redis_socketio": "redis://127.0.0.1:13002",
+ "restart_supervisor_on_update": false,
+ "restart_systemd_on_update": false,
+ "serve_default_site": true,
+ "shallow_clone": true,
+ "socketio_port": 9002,
+ "use_redis_auth": false,
+ "webserver_port": 8002
+}
