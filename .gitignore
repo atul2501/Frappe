@@ -2,6 +2,6 @@ env/
 logs/
 sites/assets/
 sites/*/private/
-*.pyc
 node_modules/
+*.pyc
 *.log
