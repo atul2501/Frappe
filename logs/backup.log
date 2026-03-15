@@ -10,3 +10,15 @@ Backup Summary for mysite.local at 2026-03-14 23:30:09.237337
 Config  : /home/atul2501/frappe-bench/sites/mysite.local/private/backups/20260314_233008-mysite_local-site_config_backup.json 220.0B
 Database: /home/atul2501/frappe-bench/sites/mysite.local/private/backups/20260314_233008-mysite_local-database.sql.gz 1.1MiB
 Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_dfd694cffc6fe11d --socket=/run/mysqld/mysqld.sock --password=********** --single-transaction --quick --lock-tables=false _dfd694cffc6fe11d | /usr/bin/gzip >> ./mysite.local/private/backups/20260315_113005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-03-15 11:30:06.973240
+Config  : /home/atul2501/frappe-bench/sites/mysite.local/private/backups/20260315_113005-mysite_local-site_config_backup.json 220.0B
+Database: /home/atul2501/frappe-bench/sites/mysite.local/private/backups/20260315_113005-mysite_local-database.sql.gz 1.1MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_dfd694cffc6fe11d --socket=/run/mysqld/mysqld.sock --password=********** --single-transaction --quick --lock-tables=false _dfd694cffc6fe11d | /usr/bin/gzip >> ./mysite.local/private/backups/20260315_173002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2026-03-15 17:30:03.614928
+Config  : /home/atul2501/frappe-bench/sites/mysite.local/private/backups/20260315_173002-mysite_local-site_config_backup.json 220.0B
+Database: /home/atul2501/frappe-bench/sites/mysite.local/private/backups/20260315_173002-mysite_local-database.sql.gz 1.1MiB
+Backup for Site mysite.local has been successfully completed
